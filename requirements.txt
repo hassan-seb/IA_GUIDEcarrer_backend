@@ -1,0 +1,25 @@
+# --- Framework Web & Serveur (FastAPI) ---
+fastapi[standard]
+uvicorn[standard]
+pydantic[email]
+python-multipart
+
+# --- Base de données PostgreSQL & Migrations ---
+sqlalchemy
+psycopg[binary]
+alembic
+
+# --- Sécurité & Authentification ---
+passlib[bcrypt]
+bcrypt
+pyjwt
+
+# --- Configuration & Requêtes HTTP (communication Backend <-> IA) ---
+python-dotenv
+httpx
+
+# --- Traitement de documents & IA (utile si un seul environnement Python est partagé avec P3) ---
+pypdf
+pillow
+openai
+google-genai
